@@ -1,6 +1,6 @@
 # 雲河島短影音與社群寫作 Skills
 
-作者：雲河島 Cloud River Island。四個 skill 都能單獨安裝。選好要用的資料夾後，整個複製到下列專案位置，保留裡面的 `SKILL.md`。目的資料夾若還沒有，可以自行建立；裝好後，在該專案開一個新對話即可試用。安裝位置可參考 [Claude Code 文件](https://code.claude.com/docs/en/skills) 與 [Codex 文件](https://developers.openai.com/codex/skills/)。
+作者：雲河島 Cloud River Island。五個 skill 都能單獨安裝。選好要用的資料夾後，整個複製到下列專案位置，保留裡面的 `SKILL.md`。目的資料夾若還沒有，可以自行建立；裝好後，在該專案開一個新對話即可試用。安裝位置可參考 [Claude Code 文件](https://code.claude.com/docs/en/skills) 與 [Codex 文件](https://developers.openai.com/codex/skills/)。
 
 ## AI 分鏡導演｜即夢 Seedance 提示詞
 
@@ -22,6 +22,10 @@
 
 **做什麼**　從配音進剪輯到最終轉碼，逐項驗收人物、字幕、卡頓、接段色差、音量及播放器偏色。**怎麼裝**　把 [video-qc-inspector](video-qc-inspector/) 複製到專案的 `.claude/skills/`（Claude Code）或 `.agents/skills/`（Codex）。**裝完能做什麼**　提供成片、定稿與母版，說「按交件清單幫我驗片」，就能按時間碼追查問題，並用附上的 FFmpeg 與 ffprobe 指令複測。
 
+## LINE／微信貼圖製作
+
+用 [line-sticker-maker](line-sticker-maker/) 從角色設定開始，做出 LINE／微信的靜態和動態貼圖，逐張檢查文字、顏色與檔案大小，再打包上架。
+
 ## English overview
 
-Four independent skills for Claude Code and Codex: plan Seedance shots, write conversational social posts and replies, check vertical-video captions against platform previews, and inspect AI-generated videos before delivery. Released under the [MIT License](LICENSE).
+Five independent skills for Claude Code and Codex: plan Seedance shots, write conversational social posts and replies, check vertical-video captions against platform previews, inspect AI-generated videos before delivery, and create LINE and WeChat stickers from character design to submission. Released under the [MIT License](LICENSE).
