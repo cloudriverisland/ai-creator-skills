@@ -6,7 +6,7 @@
 
 **做什麼**　把故事或台詞拆成鏡頭，安排動作、機位、聲音和剪接點。**怎麼裝**　把 [storyboard-director](storyboard-director/) 複製到專案的 `.claude/skills/`（Claude Code）或 `.agents/skills/`（Codex）。**裝完能做什麼**　試著說「把紙船下水拍成八秒、兩個鏡頭」，就能拿到分鏡表、每鏡所需參考圖，以及可貼進即夢的提示詞。
 
-## 去 AI 味｜社群文案真人化
+## 真人語感｜社群文案像真人寫的
 
 **做什麼**　把素材寫成口語貼文，也能針對原文的一個細節寫短留言或回覆。**怎麼裝**　把 [human-voice](human-voice/) 複製到專案的 `.claude/skills/`（Claude Code）或 `.agents/skills/`（Codex）。**裝完能做什麼**　貼上影片內容和讀者問題，說「幫我寫一段配文，再回這則留言」，就能分別得到貼文和可直接使用的回覆草稿。
 
