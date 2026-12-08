@@ -7,7 +7,7 @@ description: 倍鮮社群矩陣的員工每天發 FB、IG、脆時使用。從�
 
 這份是給倍鮮 5 位社群夥伴用的。每個人負責一個號，一個號有 FB 粉專、IG、脆三個平台，三邊發同一份內容。
 可以直接丟給 AI（Claude 或 ChatGPT）當工作規則，也可以自己照著做。
-做片看 `beixian-short-video`，文案、留言、回覆的口吻看 `beixian-human-voice`。
+做片看 `beixian-short-video`，文案、留言、回覆的口吻看 `beixian-human-voice`，保健品違禁詞看 `beixian-health-claims`（每篇發之前都要檢查）。
 
 ---
 
@@ -151,7 +151,7 @@ description: 倍鮮社群矩陣的員工每天發 FB、IG、脆時使用。從�
 - [ ] 沒有模糊補邊、沒有假音效
 - [ ] 封面自己做、上傳了，手機上看得懂
 - [ ] 文案像真人講話，最多 2 個表情
-- [ ] **沒有說治病、預防疾病、誇大效果**
+- [ ] **用 `beixian-health-claims` 檢查過，結果是「可以發」**
 - [ ] IG「分享到 FB」跟 FB 手動發，只選一種
 - [ ] 脆另外發了，附影片、一個標籤
 - [ ] 跟其他 4 個號的內容不一樣
