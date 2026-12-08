@@ -26,17 +26,18 @@
 
 用 [line-sticker-maker](line-sticker-maker/) 從角色設定開始，做出 LINE／微信的靜態和動態貼圖，逐張檢查文字、顏色與檔案大小，再打包上架。
 
-## 品牌社群矩陣四件組（倍鮮社群夥伴用）
+## 品牌社群矩陣五件組（倍鮮社群夥伴用）
 
-一個品牌開好幾個社群號、每人負責一個主題時用。四個要一起裝，彼此會互相引用。每個 skill 都在「倍鮮」實際的社群矩陣用過，換成你自己的品牌名就能用。
+一個品牌開好幾個社群號、每人負責一個主題時用。五個要一起裝，彼此會互相引用。每個 skill 都在「倍鮮」實際的社群矩陣用過，換成你自己的品牌名就能用。
 
 - **[beixian-daily-social](beixian-daily-social/)｜社群日更**　每天發 FB、IG、脆的完整流程：帳號歸屬、選題、腳本、拍剪、封面、三平台發布、回留言、隔天回看，附發前打勾清單。試著說「做今天的貼文」。
 - **[beixian-short-video](beixian-short-video/)｜短影音自動製作**　叫 Codex 或 Claude Code 一步一步做片：任務書範本、配音對稿、畫面、剪輯、字幕、封面，以及卡頓、音量、安全區的自查指令。試著說「幫我做今天的短影音」。
 - **[beixian-human-voice](beixian-human-voice/)｜真人感文案**　FB／IG 文案、脆串文、留言、回覆粉絲、私訊客服，寫得像真人、不像 AI 或廣告，並守住台灣保健食品廣告法規。試著貼上草稿說「改成真人感」。
 - **[beixian-health-claims](beixian-health-claims/)｜保健品違禁詞檢查**　依衛福部《食品及相關產品標示宣傳廣告涉及不實誇張易生誤解或醫療效能認定準則》檢查文案、字幕、口白和留言，列出醫療效能、誇張詞、中藥材效能等違規說法，附官方可用詞句和營養素功能原文，並把違規句改寫成能用的說法。試著貼上文案說「用 beixian-health-claims 檢查」。
+- **[beixian-codex-dispatch](beixian-codex-dispatch/)｜Claude 指揮 Codex**　Claude 當主管、Codex 當執行者：哪些事交給 Codex、任務書範本、貼上送出前怎麼確認、怎麼驗收回報和退件、怎麼省額度。試著說「把今天的短影音派給 Codex 做」。
 
-**怎麼裝**　四個資料夾都複製到專案的 `.claude/skills/`（Claude Code）或 `.agents/skills/`（Codex）。不用 Claude Code 或 Codex 的話，也可以把 SKILL.md 的內容貼到 ChatGPT 或 Claude 的專案指示裡。
+**怎麼裝**　五個資料夾都複製到專案的 `.claude/skills/`（Claude Code）或 `.agents/skills/`（Codex）。不用 Claude Code 或 Codex 的話，也可以把 SKILL.md 的內容貼到 ChatGPT 或 Claude 的專案指示裡。
 
 ## English overview
 
-Independent skills for Claude Code and Codex: plan Seedance shots, write conversational social posts and replies, check vertical-video captions against platform previews, inspect AI-generated videos before delivery, create LINE and WeChat stickers from character design to submission, and run a multi-account brand social matrix (daily posting workflow, AI short-video production, human-sounding copy, and a Taiwan health-food advertising compliance checker). Released under the [MIT License](LICENSE).
+Independent skills for Claude Code and Codex: plan Seedance shots, write conversational social posts and replies, check vertical-video captions against platform previews, inspect AI-generated videos before delivery, create LINE and WeChat stickers from character design to submission, and run a multi-account brand social matrix (daily posting workflow, AI short-video production, human-sounding copy, a Taiwan health-food advertising compliance checker, and a Claude-directs-Codex delegation workflow). Released under the [MIT License](LICENSE).

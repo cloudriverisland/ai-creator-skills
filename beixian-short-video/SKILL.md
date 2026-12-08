@@ -6,7 +6,7 @@ description: 倍鮮社群夥伴用 AI（Codex 或 Claude Code）自動製作、�
 # 倍鮮短影音：用 AI 自動製作與剪輯
 
 這份是「怎麼叫 AI 幫你做片」。選題和發布看 `beixian-daily-social`，文案和留言口吻看 `beixian-human-voice`。
-AI 負責做，人負責審。**每一步做完都停下來給人看，人說可以才做下一步。**
+AI 負責做，人負責審。用 Claude 指揮 Codex 做片的派工、送出、驗收方法看 `beixian-codex-dispatch`。**每一步做完都停下來給人看，人說可以才做下一步。**
 
 ---
 
