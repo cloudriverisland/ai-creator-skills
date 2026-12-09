@@ -110,9 +110,11 @@ description: Claude 指揮 Codex（ChatGPT 桌面版裡的 Codex）幫倍鮮做�
 
 ## 5. 省額度的習慣
 
+**額度小的話，照 `beixian-save-tokens` 做**（什麼事用什麼模型、等待不截圖、不中途回報）。以下是基本習慣：
+
 - Claude 回覆人的時候講重點，不要長篇大論。
 - 看畫面用縮小的截圖就夠，要看細節再放大局部。
-- 平常用 Sonnet；審腳本、審成片、檢查法規這種重要的再切 Opus。
+- 平常用 Sonnet；同一件事 Sonnet 做兩次都不好才切 Opus（詳見 `beixian-save-tokens` 第 1 節）。
 - 大量搜尋、市場調查、整理資料，交給 Codex，不要用 Claude 一個一個查。
 - 額度快重置前，把確定以後要做的事先派給 Codex。
 

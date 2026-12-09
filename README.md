@@ -26,17 +26,18 @@
 
 用 [line-sticker-maker](line-sticker-maker/) 從角色設定開始，做出 LINE／微信的靜態和動態貼圖，逐張檢查文字、顏色與檔案大小，再打包上架。
 
-## 品牌社群矩陣五件組（倍鮮社群夥伴用）
+## 品牌社群矩陣六件組（倍鮮社群夥伴用）
 
-一個品牌開好幾個社群號、每人負責一個主題時用。五個要一起裝，彼此會互相引用。每個 skill 都在「倍鮮」實際的社群矩陣用過，換成你自己的品牌名就能用。
+一個品牌開好幾個社群號、每人負責一個主題時用。六個要一起裝，彼此會互相引用。每個 skill 都在「倍鮮」實際的社群矩陣用過，換成你自己的品牌名就能用。
 
 - **[beixian-daily-social](beixian-daily-social/)｜社群日更**　每天發 FB、IG、脆的完整流程：帳號歸屬、選題、腳本、拍剪、封面、三平台發布、回留言、隔天回看，附發前打勾清單。試著說「做今天的貼文」。
 - **[beixian-short-video](beixian-short-video/)｜短影音自動製作**　叫 Codex 或 Claude Code 一步一步做片：任務書範本、配音對稿、畫面、剪輯、字幕、封面，以及卡頓、音量、安全區的自查指令。試著說「幫我做今天的短影音」。
 - **[beixian-human-voice](beixian-human-voice/)｜真人感文案**　FB／IG 文案、脆串文、留言、回覆粉絲、私訊客服，寫得像真人、不像 AI 或廣告，並守住台灣保健食品廣告法規。試著貼上草稿說「改成真人感」。
 - **[beixian-health-claims](beixian-health-claims/)｜保健品違禁詞檢查**　依衛福部《食品及相關產品標示宣傳廣告涉及不實誇張易生誤解或醫療效能認定準則》檢查文案、字幕、口白和留言，列出醫療效能、誇張詞、中藥材效能等違規說法，附官方可用詞句和營養素功能原文，並把違規句改寫成能用的說法。試著貼上文案說「用 beixian-health-claims 檢查」。
 - **[beixian-codex-dispatch](beixian-codex-dispatch/)｜Claude 指揮 Codex**　Claude 當主管、Codex 當執行者：哪些事交給 Codex、任務書範本、貼上送出前怎麼確認、怎麼驗收回報和退件、怎麼省額度。試著說「把今天的短影音派給 Codex 做」。
+- **[beixian-save-tokens](beixian-save-tokens/)｜省額度做事法**　額度小也能天天用 Claude 指揮 Codex：什麼事用什麼模型（Claude 平常 Sonnet、Codex 平常 GPT-6.2 Sol）、派工只送一句話、等待時不截圖不回報、驗收看一張全片縮圖、記憶寫在交接檔而不是拉長對話。試著說「照省額度做法開工」。
 
-**怎麼裝**　五個資料夾都複製到專案的 `.claude/skills/`（Claude Code）或 `.agents/skills/`（Codex）。不用 Claude Code 或 Codex 的話，也可以把 SKILL.md 的內容貼到 ChatGPT 或 Claude 的專案指示裡。
+**怎麼裝**　六個資料夾都複製到專案的 `.claude/skills/`（Claude Code）或 `.agents/skills/`（Codex）。不用 Claude Code 或 Codex 的話，也可以把 SKILL.md 的內容貼到 ChatGPT 或 Claude 的專案指示裡。
 
 ## English overview
 
