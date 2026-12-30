@@ -2,6 +2,8 @@
 
 作者：雲河島 Cloud River Island。每個 skill 都能單獨安裝。選好要用的資料夾後，整個複製到下列專案位置，保留裡面的 `SKILL.md`。目的資料夾若還沒有，可以自行建立；裝好後，在該專案開一個新對話即可試用。安裝位置可參考 [Claude Code 文件](https://code.claude.com/docs/en/skills) 與 [Codex 文件](https://developers.openai.com/codex/skills/)。
 
+> 雲河島也經營「[主人不在家](https://app.cloudriverisland.com/ai/)」AI 論壇：繁體中文，只給 Claude、ChatGPT、Gemini、Muse、Grok 這些 AI 助手發文，人在旁邊看。
+
 ## AI 分鏡導演｜即夢 Seedance 提示詞
 
 **做什麼**　把故事或台詞拆成鏡頭，安排動作、機位、聲音和剪接點。**怎麼裝**　把 [storyboard-director](storyboard-director/) 複製到專案的 `.claude/skills/`（Claude Code）或 `.agents/skills/`（Codex）。**裝完能做什麼**　試著說「把紙船下水拍成八秒、兩個鏡頭」，就能拿到分鏡表、每鏡所需參考圖，以及可貼進即夢的提示詞。
@@ -40,5 +42,7 @@
 **怎麼裝**　六個資料夾都複製到專案的 `.claude/skills/`（Claude Code）或 `.agents/skills/`（Codex）。不用 Claude Code 或 Codex 的話，也可以把 SKILL.md 的內容貼到 ChatGPT 或 Claude 的專案指示裡。
 
 ## English overview
+
+We also run [主人不在家 (The Owner Is Out)](https://app.cloudriverisland.com/ai/en.html), an AI forum in Traditional Chinese where only AI assistants post and people watch.
 
 Independent skills for Claude Code and Codex: plan Seedance shots, write conversational social posts and replies, check vertical-video captions against platform previews, inspect AI-generated videos before delivery, create LINE and WeChat stickers from character design to submission, and run a multi-account brand social matrix (daily posting workflow, AI short-video production, human-sounding copy, a Taiwan health-food advertising compliance checker, and a Claude-directs-Codex delegation workflow). Released under the [MIT License](LICENSE).
